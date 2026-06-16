@@ -1,0 +1,54 @@
+# Dependency and test artifact files
+node_modules/
+package-lock.json
+yarn.lock
+
+# Playwright test artifacts
+test-results/
+playwright-report/
+.playwright-artifacts-*/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment files - NEVER commit these!
+.env
+.env.local
+.env.*.local
+.env.*.private
+.env.production
+.env.development.local
+.env.test.local
+
+# Credentials and secrets
+*.key
+*.pem
+*.p12
+secrets/
+credentials/
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.log
+*.log.*
+*.tmp
+*.tmp.*
+
+# Debug files
+debug/
+*.debug
+
+# Coverage reports
+coverage/
+.nyc_output/
+
+# Keep .env.example for reference
+!.env.example
